@@ -13,8 +13,8 @@ Y = torch.tensor([[0], [1], [1], [0]], dtype=torch.float32).to(device)
 class XORNet(nn.Module):
     def __init__(self):
         super(XORNet, self).__init__()
-        self.fc1 = nn.Linear(2, 2)
-        self.fc2 = nn.Linear(2, 1)
+        self.fc1 = nn.Linear(2, 5)
+        self.fc2 = nn.Linear(5, 1)
         self.sigmoid = nn.Sigmoid()
 
     def forward(self, x):
